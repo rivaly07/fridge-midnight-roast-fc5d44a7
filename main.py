@@ -8,7 +8,7 @@ cannot be created or written, it falls back to ./output/entry.txt.
 import os
 
 ROAST = (
-    "At 00:05, my fridge cited “unauthorized hunger”—so I’m eating its camera."
+    "At 00:05, I asked for leftovers; my fridge denied “unauthorized hunger” and filed me as tomorrow’s leftovers."
 )
 
 
